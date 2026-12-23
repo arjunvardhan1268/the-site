@@ -1,4 +1,20 @@
 /.quarto/
 /_site/
 
-**/*.quarto_ipynb
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.quarto_ipynb
+.venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Secrets
+.env
