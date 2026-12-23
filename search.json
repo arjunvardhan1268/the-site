@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "posts/first-post/index.html",
+    "href": "posts/first-post/index.html",
+    "title": "First post",
+    "section": "",
+    "text": "Inline math looks like \\(e^{i\\pi} + 1 = 0\\), and display math like this:\n\\[\n\\int_{-\\infty}^{\\infty} e^{-x^2}\\,dx = \\sqrt{\\pi}\n\\]\nFootnotes work too.1"
+  },
+  {
+    "objectID": "posts/first-post/index.html#footnotes",
+    "href": "posts/first-post/index.html#footnotes",
+    "title": "First post",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nLike this one.↩︎"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I write about whatever I’m interested in at the moment."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "The Site",
+    "section": "",
+    "text": "First post\n\n\n\nmeta\n\nmath\n\n\n\n\n\n\n\n\n\n\n\nDec 22, 2026\n\n\n\n\n\nNo matching items"
+  }
+]

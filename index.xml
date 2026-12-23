@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>The Site</title>
+<link>https://arjunvardhan1268.github.io/the-site/</link>
+<atom:link href="https://arjunvardhan1268.github.io/the-site/index.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Mon, 21 Dec 2026 18:30:00 GMT</lastBuildDate>
+<item>
+  <title>First post</title>
+  <link>https://arjunvardhan1268.github.io/the-site/posts/first-post/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Inline math looks like <img src="https://latex.codecogs.com/png.latex?e%5E%7Bi%5Cpi%7D%20+%201%20=%200">, and display math like this:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cint_%7B-%5Cinfty%7D%5E%7B%5Cinfty%7D%20e%5E%7B-x%5E2%7D%5C,dx%20=%20%5Csqrt%7B%5Cpi%7D%0A"></p>
+<p>Footnotes work too.<sup>1</sup></p>
+
+
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>Like this one.↩︎</p></li>
+</ol>
+</section></div> ]]></description>
+  <category>meta</category>
+  <category>math</category>
+  <guid>https://arjunvardhan1268.github.io/the-site/posts/first-post/</guid>
+  <pubDate>Mon, 21 Dec 2026 18:30:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
