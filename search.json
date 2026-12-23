@@ -7,6 +7,13 @@
     "text": "Inline math looks like \\(e^{i\\pi} + 1 = 0\\), and display math like this:\n\\[\n\\int_{-\\infty}^{\\infty} e^{-x^2}\\,dx = \\sqrt{\\pi}\n\\]\nFootnotes work too.1"
   },
   {
+    "objectID": "posts/first-post/index.html#trying-stuff-out",
+    "href": "posts/first-post/index.html#trying-stuff-out",
+    "title": "First post",
+    "section": "",
+    "text": "Inline math looks like \\(e^{i\\pi} + 1 = 0\\), and display math like this:\n\\[\n\\int_{-\\infty}^{\\infty} e^{-x^2}\\,dx = \\sqrt{\\pi}\n\\]\nFootnotes work too.1"
+  },
+  {
     "objectID": "posts/first-post/index.html#footnotes",
     "href": "posts/first-post/index.html#footnotes",
     "title": "First post",
