@@ -4,6 +4,8 @@ date: 2026-12-22
 categories: [meta, math]
 ---
 
+## Trying stuff out
+
 Inline math looks like $e^{i\pi} + 1 = 0$, and display math like this:
 
 $$
