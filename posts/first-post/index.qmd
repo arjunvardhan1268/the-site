@@ -1,0 +1,15 @@
+---
+title: "First post"
+date: 2026-12-22
+categories: [meta, math]
+---
+
+Inline math looks like $e^{i\pi} + 1 = 0$, and display math like this:
+
+$$
+\int_{-\infty}^{\infty} e^{-x^2}\,dx = \sqrt{\pi}
+$$
+
+Footnotes work too.[^1]
+
+[^1]: Like this one.
